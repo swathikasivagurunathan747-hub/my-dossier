@@ -154,7 +154,7 @@ export default function Hero() {
               className="absolute inset-0 bg-secondary/40 border border-light-accent/20 rounded-2xl overflow-hidden shadow-2xl z-10 group"
             >
               <img
-                src="/avatar.jpg"
+                src="/profile_photo.jpeg"
                 alt="Swathika S - Profile Photo"
                 className="w-full h-full object-cover transition-transform duration-700 ease-in-out scale-105 group-hover:scale-100"
               />
